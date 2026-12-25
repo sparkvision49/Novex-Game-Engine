@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+e2b738398c44fc27f4a4389d922c2650 novex_res.o

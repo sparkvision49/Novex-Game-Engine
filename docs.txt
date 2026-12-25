@@ -1,0 +1,123 @@
+Novex Game Engine (NGE)
+Copyrite©️ by SV(spark vision)
+version demo V0.1
+coder: sobhan coder
+
+
+1 - create a main.cpp in a new folder
+2 - headers:
+#include <Engine.h> | for init, gameloop, setfps and shotdown and exit game
+#include <Graphics.h> | for set BG color, create rect, change rect position
+#include <Color.h> | for a color : COLOR::RED and ...
+#include <Keyboard.h> | for a keyboard and create movement
+
+3 - init game: 
+#include <Engine.h>
+
+int main() {
+    Engine::init("Title", 600, 400);
+
+    while (Engine::running) {
+        Engine::run();
+
+    }
+    Engine::shutdown();
+}
+Engine::init(title, screen width, screen height)
+
+
+
+
+4 - set bg color:
+#include <Engine.h>
+#include <Graphics.h>
+#include <Color.h>
+
+int main() {
+    Engine::init("Title", 600, 400);
+
+    while (Engine::running) {
+        Engine::run();
+
+        Graphics::setBgColor(COLOR::BLACK)
+
+        Graphics::update();
+    }
+    Engine::shutdown();
+}
+Graphics::setBgColor(Color) or Graphics::setBgColor(r, g, b, a)
+Graphics::update() for update screen and set bg color, draws and Graphics
+
+
+
+5 - create rect
+#include <Engine.h>
+#include <Graphics.h>
+#include <Color.h>
+
+int main() {
+    Engine::init("Title", 600, 400);
+
+    Graphics::createRect("rect", 0, 0, 100, 100);
+
+    while (Engine::running) {
+        Engine::run();
+
+        Graphics::setBgColor(COLOR::BLACK);
+
+        Graphics::changeRectPos("rect", 100, 200);
+        Graphics::showRect("rect", COLOR::RED);
+
+        Graphics::update();
+    }
+    Engine::shutdown();
+}
+Graphics::createRect(name, x, y, w, h);
+Graphics::changeRectPos(name, x, y);
+Graphics::createRect(name, Color) or Graphics::createRect(name, r, g, b, a);
+
+
+
+6 - keys
+#include <Engine.h>
+#include <Graphics.h>
+#include <Keyboard.h>
+#include <Color.h>
+
+int main() {
+    Engine::init("Title", 600, 400);
+
+    while (Engine::running) {
+        Engine::run();
+
+        const bool* key = KeyBoard::getState();
+
+        if (key[KEY_0]) Graphics::setBgColor(COLOR::BLACK);
+        if (key[KEY_1]) Graphics::setBgColor(COLOR::WHITE);
+
+        Graphics::update();
+    }
+    Engine::shutdown();
+}
+
+
+
+7 - change fps 
+#include <Engine.h>
+#include <Graphics.h>
+#include <Color.h>
+
+int main() {
+    Engine::init("Title", 600, 400);
+
+    while (Engine::running) {
+        Engine::run();
+
+        Graphics::setBgColor(COLOR::BLACK)
+
+        Graphics::update();
+        Engine::setFps(60);
+    }
+    Engine::shutdown();
+}
+Engine::setFps(fps)

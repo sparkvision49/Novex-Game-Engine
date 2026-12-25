@@ -1,0 +1,3 @@
+D:/SV/SV Game engine/game/NOVEX_Project/build/CMakeFiles/NOVEX_Game.dir
+D:/SV/SV Game engine/game/NOVEX_Project/build/CMakeFiles/edit_cache.dir
+D:/SV/SV Game engine/game/NOVEX_Project/build/CMakeFiles/rebuild_cache.dir
